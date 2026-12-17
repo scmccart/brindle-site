@@ -1,4 +1,4 @@
-/* Brindle 0.3.0 UI tokens, written by `brindle --export-ui-tokens`.
+/* Brindle 0.4.0 UI tokens, written by `brindle --export-ui-tokens`.
    Generated from the built-in themes: don't edit by hand. */
 
 :root,
@@ -150,7 +150,7 @@
   --muted-foreground: #938a74;
   --accent: #33312c;
   --accent-foreground: #ebdbb2;
-  --destructive: #cc241d;
+  --destructive: #cf2f28;
   --destructive-foreground: #ffffff;
   --border: #3f3d39;
   --input: #3f3d39;
